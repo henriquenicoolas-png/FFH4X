@@ -1,0 +1,33 @@
+FFH4X_Panel/
+├── build.gradle (root)
+├── settings.gradle
+├── gradle.properties
+├── app/
+│   ├── build.gradle
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/ffh4x/panel/
+│           │   ├── MainActivity.java
+│           │   ├── FloatingPanelService.java
+│           │   └── utils/
+│           │       └── PanelStatus.java
+│           └── res/
+│               ├── layout/
+│               │   ├── activity_main.xml
+│               │   ├── panel_floating.xml
+│               │   └── slider_item.xml
+│               ├── drawable/
+│               │   ├── bg_panel.xml
+│               │   ├── bg_button_inject.xml
+│               │   ├── bg_button_start.xml
+│               │   ├── bg_slider_track.xml
+│               │   ├── bg_slider_progress.xml
+│               │   ├── bg_status_bar.xml
+│               │   └── ic_launcher.xml
+│               ├── values/
+│               │   ├── colors.xml
+│               │   ├── strings.xml
+│               │   └── styles.xml
+│               └── raw/
+│                   └── (vazio - para futuros assets)
